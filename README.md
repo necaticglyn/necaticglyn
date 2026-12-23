@@ -14,3 +14,7 @@ Gerçek işletmelerde kullanılan yazılımlar geliştiriyorum. Tam zamanlı iş
 | **[Yapay zekâ çalışmaları](https://github.com/necaticglyn/Ai-portfolio)** | MNIST CNN ve diğerleri | Python |
 
 Ürün kodları ticari olduğu için gizli depolarda.
+
+## Sertifikalar
+
+Cisco Networking Academy: JavaScript Essentials 1-2, Network Defense, Networking Basics, Cybersecurity, IoT, Industrial Networking, Modern AI, HTML, Digital Safety. [Credly üzerinden doğrulayın](https://www.credly.com/users/necati-caglayan)
